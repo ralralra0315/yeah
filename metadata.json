@@ -1,0 +1,5 @@
+{
+  "name": "한림대 통금 지킴이",
+  "description": "경기대학교에서 한림대학교 학생생활관까지, 통금 시간을 지키기 위한 최적의 출발 시간을 계산해줍니다.",
+  "requestFramePermissions": ["geolocation"]
+}
